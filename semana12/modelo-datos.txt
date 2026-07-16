@@ -1,0 +1,23 @@
+Entidad: Causa
+
+Campos:
+
+id
+titulo
+descripcion
+fecha
+
+¿Para qué sirve?
+Permite almacenar la información de las causas o iniciativas comunitarias creadas por los ciudadanos.
+
+Entidad: Apoyo
+
+Campos:
+
+id
+causa_id
+nombre
+fecha
+
+¿Para qué sirve?
+Permite registrar los apoyos que recibe cada causa y hacer seguimiento a la participación de la comunidad.

@@ -1,0 +1,7 @@
+Un ciudadano crea una causa comunitaria desde la plataforma.
+La causa queda registrada en la base de datos.
+Otros ciudadanos pueden visualizar las causas disponibles.
+Los usuarios apoyan la causa mediante un botón de apoyo.
+El sistema registra y cuenta automáticamente los apoyos recibidos.
+Cuando la causa reúne los apoyos necesarios, el sistema genera un documento PDF con la petición.
+El documento puede ser compartido o presentado ante las entidades correspondientes.
